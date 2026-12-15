@@ -1,0 +1,25 @@
+SKILLSWAP VISUAL REDESIGN — NEOMATHIC-INSPIRED
+
+This patch replaces:
+- app/page.tsx
+- app/globals.css
+- app/layout.tsx
+
+It keeps the existing localStorage demo data model and booking, cancellation,
+rating, wallet ledger, member switcher, and mentor offer workflows.
+It is a frontend/UI redesign only; it does not add a production database or
+server-side transaction security.
+
+Install on your Mac:
+1. Stop the dev server with Control+C.
+2. From ~/skillswap, create a backup:
+   zip -r ~/Desktop/skillswap-before-visual-redesign.zip . -x "node_modules/*" ".next/*" ".git/*"
+3. Download this ZIP into ~/Downloads.
+4. Run:
+   unzip -o ~/Downloads/skillswap-neomathic-visual-redesign.zip -d ~/skillswap
+5. Run:
+   npm run build
+6. If successful:
+   npm run dev
+
+Open http://localhost:3000
